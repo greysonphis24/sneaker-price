@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: sneaker-price
+    env: node
+    plan: free
+    buildCommand: "npm install"
+    startCommand: "npm start"
